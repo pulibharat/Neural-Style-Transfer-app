@@ -115,6 +115,26 @@ pip install -r requirements.txt && python scripts/download_weights.py
 - Pin Python with a `.python-version` file containing `3.12` (do not use `3.12.17`; Render cannot install it).
 - On Render, use **Manual Deploy → Deploy latest commit** so the build picks up the newest `main`, not an old failed deploy.
 
+### Deploy on Hugging Face Spaces (recommended)
+
+This repo now includes a `Dockerfile`, so you can deploy it as a **Docker Space**.
+
+1. Create a new Space on Hugging Face.
+2. Select **SDK: Docker**.
+3. Connect your GitHub repo (`pulibharat/Neural-Style-Transfer`) or push this code to the Space repo.
+4. In the Space settings, set hardware to at least CPU Basic (more RAM is better for PyTorch).
+5. (Optional) Add env vars:
+   - `INFERENCE_SIZE=256` for stability, `384` for better quality
+   - `DECODER_WEIGHT_URL=<your decoder_2.pth release URL>` if you want to override the default
+
+The container listens on port `7860` (Spaces default), and runs:
+
+```bash
+gunicorn --bind 0.0.0.0:7860 --timeout 300 --workers 1 --threads 1 app:app
+```
+
+If your first request is slow, that is expected while model weights download and load.
+
 ## Optional training
 
 If you want to train new weights, run:

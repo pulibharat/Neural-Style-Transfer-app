@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.gitignore
+weights/
+content_data/
+content_img/
+style_data/
+style_img/
+experiment/
+*.pth
+*.pt

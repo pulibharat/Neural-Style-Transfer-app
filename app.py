@@ -205,13 +205,22 @@ def index():
                 except (FileNotFoundError, RuntimeError) as e:
                     error = (
                         'Model weights failed to load on the server. '
-                        'Redeploy the latest code from GitHub (main), then check Render logs. '
+                        'Check server logs for download/load errors. '
                         f'Details: {e}'
                     )
                 except Exception as e:
                     error = str(e)
             else:
                 error = 'Please upload both a content image and a style image.'
+        else:
+            # Surface validation/CSRF issues instead of silently returning no result.
+            flat_errors = []
+            for field_name, messages in form.errors.items():
+                label = getattr(getattr(form, field_name, None), 'label', None)
+                prefix = label.text if label is not None else field_name
+                for message in messages:
+                    flat_errors.append(f'{prefix}: {message}')
+            error = ' '.join(flat_errors) if flat_errors else 'Form validation failed. Please try again.'
 
     return render_template('index.html', form=form, result_image=result_image, content_image=content_filename,
                            style_image=style_filename, error=error)
@@ -227,8 +236,7 @@ def internal_error(exc):
         content_image=None,
         style_image=None,
         error=(
-            'Internal server error — often caused by out-of-memory on Render free tier (512 MB). '
-            'Try smaller JPG images or upgrade your instance.'
+            'Internal server error. Check application logs for details.'
         ),
     ), 500
 

@@ -15,13 +15,15 @@ Upload your content image and select a style to instantly transform it!
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="50%">
+      <td align="center">
         <b>Input Image</b><br>
-        <img src="Screenshot%202026-06-16%20222503.png" width="300" alt="Input">
+        <img src="Screenshot%202026-06-16%20222503.png" width="500" alt="Input">
       </td>
-      <td align="center" width="50%">
+    </tr>
+    <tr>
+      <td align="center">
         <b>Styled Output</b><br>
-        <img src="Screenshot%202026-06-16%20222519.png" width="300" alt="Output">
+        <img src="Screenshot%202026-06-16%20222519.png" width="500" alt="Output">
       </td>
     </tr>
   </table>

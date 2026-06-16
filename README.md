@@ -12,21 +12,15 @@ Upload your content image and select a style to instantly transform it!
 
 ### Example Results
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <b>Input Image</b><br>
-        <img src="Screenshot%202026-06-16%20222503.png" width="500" alt="Input">
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <b>Styled Output</b><br>
-        <img src="Screenshot%202026-06-16%20222519.png" width="500" alt="Output">
-      </td>
-    </tr>
-  </table>
+<div align="center" style="width: 100%; margin: 0 auto; padding: 0 20px;">
+  <div style="margin: 20px 0;">
+    <b>Input Image</b><br>
+    <img src="Screenshot%202026-06-16%20222503.png" width="90%" style="max-width: 900px; height: auto;" alt="Input">
+  </div>
+  <div style="margin: 20px 0;">
+    <b>Styled Output</b><br>
+    <img src="Screenshot%202026-06-16%20222519.png" width="90%" style="max-width: 900px; height: auto;" alt="Output">
+  </div>
 </div>
 
 ---

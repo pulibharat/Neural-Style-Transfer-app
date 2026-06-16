@@ -10,6 +10,23 @@ You can try the live demo here: **[Neural Style Transfer on Hugging Face Spaces]
 
 Upload your content image and select a style to instantly transform it!
 
+### Example Results
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <b>Input Image</b><br>
+        <img src="Screenshot%202026-06-16%20222503.png" width="300" alt="Input">
+      </td>
+      <td align="center" width="50%">
+        <b>Styled Output</b><br>
+        <img src="Screenshot%202026-06-16%20222519.png" width="300" alt="Output">
+      </td>
+    </tr>
+  </table>
+</div>
+
 ---
 
 ## What to push to GitHub
@@ -55,7 +72,6 @@ These files are excluded by `.gitignore`.
   static/
   utils/
   Demo_IO_Images/
-  images/          # Add this for demo screenshots
   weights/         # not tracked by git
 ```
 

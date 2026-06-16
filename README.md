@@ -1,6 +1,16 @@
 # Neural Style Transfer Flask App
 
+> **🚀 Live Demo Available!** Try it now: [![Hugging Face Spaces](https://img.shields.io/badge/Hugging%20Face-Spaces-blue?logo=huggingface)](https://huggingface.co/spaces/24pa1a429/NST-1)
+
 This repository contains a Flask-based demo for neural style transfer and the training code used to create the model.
+
+## 📸 Demo
+
+You can try the live demo here: **[Neural Style Transfer on Hugging Face Spaces](https://huggingface.co/spaces/24pa1a429/NST-1)**
+
+Upload your content image and select a style to instantly transform it!
+
+---
 
 ## What to push to GitHub
 
@@ -45,7 +55,8 @@ These files are excluded by `.gitignore`.
   static/
   utils/
   Demo_IO_Images/
-  weights/  # not tracked by git
+  images/          # Add this for demo screenshots
+  weights/         # not tracked by git
 ```
 
 ## Local setup

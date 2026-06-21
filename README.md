@@ -117,7 +117,7 @@ http://localhost:5000
 - **VGG** (`vgg_normalised.pth`): auto-downloaded from the [AdaIN release](https://github.com/naoto0804/pytorch-AdaIN/releases/tag/v0.0.0) if missing.
 - **Decoder** (`decoder_2.pth`): use **your trained checkpoint** — not the public `decoder.pth`.
 
-### Deploy your trained `decoder_2.pth` on Render
+### Deploy your trained `decoder_2.pth` on Render.
 
 1. On GitHub: **Releases → Create a new release** → attach `decoder_2.pth` from your local `weights/` folder.
 2. Copy the release asset URL (right-click the file → copy link).
@@ -166,4 +166,4 @@ If you want to train new weights, run:
 python train.py --batch_size 4 --epochs 10 --experiment big_Data --content_dir content_img --style_dir style_img
 ```
 
-If you use a custom weights location, update `app.py` or pass `--vgg`.
+If you use a custom weights location,  update `app.py` or pass `--vgg'.

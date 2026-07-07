@@ -160,7 +160,7 @@ If your first request is slow, that is expected while model weights download and
 
 ## Optional training
 
-If you want to train new weights, run:
+If you want to train new weights, run this:
 
 ```powershell
 python train.py --batch_size 4 --epochs 10 --experiment big_Data --content_dir content_img --style_dir style_img
